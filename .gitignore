@@ -1,0 +1,34 @@
+# Gradle and Android build output
+.gradle/
+.kotlin/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+output-metadata.json
+
+# Local configuration
+local.properties
+*.iml
+
+# Signing keys and secrets: never commit these
+*.jks
+*.keystore
+keystore.properties
+.env
+.env.*
+
+# Biometric models are distributed separately, not shipped in the repo
+*.task
+*.tflite
+*.onnx
+
+# Editors and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
