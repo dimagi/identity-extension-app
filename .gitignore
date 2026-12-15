@@ -22,10 +22,23 @@ keystore.properties
 .env
 .env.*
 
-# Biometric models are distributed separately, not shipped in the repo
+# Models are data: always uploaded through PersonalID and delivered by CommCare, never committed.
+# This covers the palm reference app's exported model files, wherever they land.
 *.task
 *.tflite
 *.onnx
+palm_compnet.bin
+palm_model.json
+
+# A real person's palm template (the palm reference app's control palm): never in this public repo.
+control-palm.json
+
+# Test fixtures derived from research-dataset palm photos. Synthetic fixtures belong in
+# src/test/resources/synthetic/ instead.
+**/src/test/resources/fixtures/
+
+# The palm reference app's receiver settings hold an access token.
+receiver.properties
 
 # Editors and OS
 .idea/
